@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FluchInfo — Robotique, Électronique &amp; Systèmes Embarqués</title>
-    <meta name="description" content="Portfolio et laboratoire de projets d'Axel Fluchot : robotique, animatronique, électronique embarquée et développement logiciel.">
+    <title>FluchInfo — Innovation Créative · Robotique &amp; Programmation</title>
+    <meta name="description" content="Portfolio et laboratoire de projets d'Axel Fluchot : robotique, animatronique, électronique embarquée et programmation.">
     <link rel="canonical" href="https://fluchinfo.onrender.com/">
-    <meta property="og:title" content="FluchInfo — Robotique &amp; Électronique">
-    <meta property="og:description" content="Projets robotiques, systèmes embarqués et conceptions d'Axel Fluchot.">
+    <meta property="og:title" content="FluchInfo — Innovation Créative">
+    <meta property="og:description" content="Prototypes robotiques, systèmes embarqués et expériences de programmation d'Axel Fluchot.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://fluchinfo.onrender.com/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,6 +16,13 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body id="top">
+
+    <div class="top-promo" id="top-promo">
+        <div class="container top-promo-inner">
+            <p>Besoin d'un site web ? <a href="https://alexwebcreation.onrender.com" target="_blank" rel="noopener">Découvrir AlexWebCreation &#8599;</a></p>
+            <button type="button" class="promo-close" id="promo-close" aria-label="Fermer l'annonce">&times;</button>
+        </div>
+    </div>
 
     <header class="site-header">
         <div class="container header-inner">
@@ -45,10 +52,16 @@
             <div class="hero-glow" aria-hidden="true"></div>
             <div class="container hero-layout">
                 <div class="hero-copy">
-                    <p class="eyebrow">Axel Fluchot · Dijon</p>
-                    <h1>Concevoir des machines qui <span class="accent-text">bougent</span> et répondent.</h1>
+                    <div class="hero-brand">
+                        <img src="IMG/logo.png" alt="Logo FluchInfo" class="hero-logo" onerror="this.remove()">
+                        <div class="hero-brand-titles">
+                            <span class="hero-brand-name">FLUCH<span>INFO</span></span>
+                            <span class="eyebrow">Axel Fluchot · Dijon</span>
+                        </div>
+                    </div>
+                    <h1>INNOVATION <span class="accent-text">CRÉATIVE</span></h1>
                     <p class="hero-lead">
-                        Étudiant en 2<sup>e</sup> année de prépa ingénieur à ESEO Dijon (2<sup>e</sup> de promotion) et sélectionné aux WorldSkills en électronique. Ici, je documente mes prototypes robotiques, mes cartes embarquées et quelques outils logiciels.
+                        Étudiant en 2<sup>e</sup> année de prépa ingénieur à ESEO Dijon et sélectionné aux WorldSkills en électronique. Ici, je documente et partage mes prototypes robotiques et mes expériences de programmation.
                     </p>
                     <div class="hero-actions">
                         <a href="#robotique" class="btn btn-primary">Voir les projets</a>
@@ -183,7 +196,7 @@
 
                         <div class="project-info">
                             <div class="meta-line">
-                                <span class="badge badge-available">Disponible · 350 €</span>
+                                <span class="badge badge-available">1 en stock · 150 €</span>
                                 <span class="mono-tag">DÉCOR MOTORISÉ</span>
                             </div>
                             <h3>Décor animé — Poppy Playtime</h3>
@@ -197,6 +210,7 @@
                             </div>
                             <div class="card-actions">
                                 <a href="https://www.vinted.fr/items/7029425645-decor-anime-de-lunivers-poppy-playtime" target="_blank" rel="noopener" class="btn btn-primary">Voir l'annonce</a>
+                                <a href="docs/rapport-poppy-playtime.pdf" target="_blank" rel="noopener" class="btn btn-ghost">Voir le rapport PDF</a>
                                 <a href="#contact" class="btn btn-ghost" data-subject="Décor animé Poppy Playtime">Poser une question</a>
                             </div>
                         </div>
@@ -214,17 +228,20 @@
                                 <div class="carousel-slide">
                                     <img src="IMG/piano3.jpg.png" alt="Electro-Piano électronique interne" class="zoomable" loading="lazy">
                                 </div>
+                                <div class="carousel-slide">
+                                    <video src="IMG/piano4.mp4" controls playsinline preload="metadata"></video>
+                                </div>
                             </div>
                             <div class="carousel-bar">
-                                <button type="button" class="carousel-btn carousel-prev" aria-label="Image précédente">&#8592;</button>
-                                <span class="carousel-counter">1 / 3</span>
-                                <button type="button" class="carousel-btn carousel-next" aria-label="Image suivante">&#8594;</button>
+                                <button type="button" class="carousel-btn carousel-prev" aria-label="Média précédent">&#8592;</button>
+                                <span class="carousel-counter">1 / 4</span>
+                                <button type="button" class="carousel-btn carousel-next" aria-label="Média suivant">&#8594;</button>
                             </div>
                         </div>
 
                         <div class="project-info">
                             <div class="meta-line">
-                                <span class="badge badge-sold">Vendu · 150 €</span>
+                                <span class="badge badge-sold">0 en stock · 100 €</span>
                                 <span class="mono-tag">AUTOMATISME</span>
                             </div>
                             <h3>Electro-Piano</h3>
@@ -241,13 +258,83 @@
                             </div>
                         </div>
                     </article>
+
+                    <article class="project-row">
+                        <div class="carousel" data-carousel data-auto-prefix="IMG/ARMUNO" data-auto-ext=".png" data-auto-max="15" data-auto-alt="Bras robotique ARMUNO">
+                            <div class="carousel-stage">
+                                <div class="carousel-empty">
+                                    <span class="mono-label">PRÉ-CARROUSEL</span>
+                                    <p>Ajoute <code>IMG/ARMUNO1.png</code>, <code>IMG/ARMUNO2.png</code>… pour afficher les photos.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-bar">
+                                <button type="button" class="carousel-btn carousel-prev" aria-label="Image précédente">&#8592;</button>
+                                <span class="carousel-counter">0 / 0</span>
+                                <button type="button" class="carousel-btn carousel-next" aria-label="Image suivante">&#8594;</button>
+                            </div>
+                        </div>
+
+                        <div class="project-info">
+                            <div class="meta-line">
+                                <span class="badge badge-progress">Prototype réalisé</span>
+                                <span class="mono-tag">BRAS 4 AXES</span>
+                            </div>
+                            <h3>ARMUNO</h3>
+                            <p>
+                                Bras robotique à 4 axes conçu et réalisé intégralement en solo : modélisation 3D sous Blender, impression des pièces, pilotage de quatre servomoteurs SG90 par Arduino Uno et double joystick analogique, mis en scène sur un diorama de convoyeur d'entrepôt.
+                            </p>
+                            <div class="tech-tags">
+                                <span>Arduino Uno</span>
+                                <span>4 × SG90</span>
+                                <span>Blender · 3D</span>
+                            </div>
+                            <div class="card-actions">
+                                <a href="#contact" class="btn btn-ghost" data-subject="Question sur le projet ARMUNO">En savoir plus</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-row project-row-reverse">
+                        <div class="carousel" data-carousel data-auto-prefix="IMG/PUD" data-auto-ext=".png" data-auto-max="15" data-auto-alt="Projet PUD">
+                            <div class="carousel-stage">
+                                <div class="carousel-empty">
+                                    <span class="mono-label">PRÉ-CARROUSEL</span>
+                                    <p>Ajoute <code>IMG/PUD1.png</code>, <code>IMG/PUD2.png</code>… pour afficher les photos.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-bar">
+                                <button type="button" class="carousel-btn carousel-prev" aria-label="Image précédente">&#8592;</button>
+                                <span class="carousel-counter">0 / 0</span>
+                                <button type="button" class="carousel-btn carousel-next" aria-label="Image suivante">&#8594;</button>
+                            </div>
+                        </div>
+
+                        <div class="project-info">
+                            <div class="meta-line">
+                                <span class="badge badge-progress">Documentation en cours</span>
+                                <span class="mono-tag">PROJET HARDWARE</span>
+                            </div>
+                            <h3>PUD</h3>
+                            <p>
+                                Prototype électronique et mécanique — description détaillée et fiche technique à compléter.
+                            </p>
+                            <div class="tech-tags">
+                                <span>Électronique</span>
+                                <span>Mécanique</span>
+                                <span>Prototype</span>
+                            </div>
+                            <div class="card-actions">
+                                <a href="#contact" class="btn btn-ghost" data-subject="Question sur le projet PUD">En savoir plus</a>
+                            </div>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <section id="informatique" class="section section-compact">
+        <section id="informatique" class="section section-dev">
             <div class="container">
-                <div class="section-head section-head-sm">
+                <div class="section-head">
                     <span class="section-index">02</span>
                     <div>
                         <h2>Projets Informatiques</h2>
@@ -255,48 +342,64 @@
                     </div>
                 </div>
 
-                <div class="mini-grid">
-                    <article class="mini-card">
-                        <div class="mini-media">
-                            <img src="IMG/GM1.jpg" alt="Capture Game-Master" class="zoomable mini-main-img" loading="lazy">
-                            <div class="mini-thumbs">
-                                <button type="button" class="is-active" data-preview="IMG/GM1.jpg" aria-label="Vue 1"></button>
-                                <button type="button" data-preview="IMG/GM2.jpg" aria-label="Vue 2"></button>
-                                <button type="button" data-preview="IMG/GM3.jpg" aria-label="Vue 3"></button>
+                <div class="dev-grid">
+                    <article class="dev-card">
+                        <div class="carousel" data-carousel>
+                            <div class="carousel-stage carousel-stage-wide">
+                                <div class="carousel-slide is-active">
+                                    <img src="IMG/GM1.jpg" alt="Capture Game-Master vue 1" class="zoomable" loading="lazy">
+                                </div>
+                                <div class="carousel-slide">
+                                    <img src="IMG/GM2.jpg" alt="Capture Game-Master vue 2" class="zoomable" loading="lazy">
+                                </div>
+                                <div class="carousel-slide">
+                                    <img src="IMG/GM3.jpg" alt="Capture Game-Master vue 3" class="zoomable" loading="lazy">
+                                </div>
+                            </div>
+                            <div class="carousel-bar">
+                                <button type="button" class="carousel-btn carousel-prev" aria-label="Image précédente">&#8592;</button>
+                                <span class="carousel-counter">1 / 3</span>
+                                <button type="button" class="carousel-btn carousel-next" aria-label="Image suivante">&#8594;</button>
                             </div>
                         </div>
-                        <div class="mini-body">
+                        <div class="dev-body">
                             <span class="mono-tag">Python 3.12 · Pygame · SQLite</span>
                             <h3>Game-Master</h3>
                             <p>Collection de mini-jeux avec gestion de profils locaux (base SQLite) et personnalisation par fichiers texte.</p>
-                            <a href="#contact" class="text-link" data-subject="Accès au projet Game-Master">Demander l'accès &#8594;</a>
+                            <div class="card-actions">
+                                <a href="#contact" class="btn btn-ghost" data-subject="Accès au projet Game-Master">Demander l'accès &#8594;</a>
+                            </div>
                         </div>
                     </article>
 
-                    <article class="mini-card">
-                        <div class="mini-media">
-                            <img src="IMG/fnaf1.png" alt="Capture FNAF Minecraft" class="zoomable mini-main-img" loading="lazy">
-                            <div class="mini-thumbs">
-                                <button type="button" class="is-active" data-preview="IMG/fnaf1.png" aria-label="Vue 1"></button>
-                                <button type="button" data-preview="IMG/fnaf2.png" aria-label="Vue 2"></button>
+                    <article class="dev-card">
+                        <div class="carousel" data-carousel>
+                            <div class="carousel-stage carousel-stage-wide">
+                                <div class="carousel-slide is-active">
+                                    <img src="IMG/fnaf1.png" alt="Capture FNAF Minecraft vue 1" class="zoomable" loading="lazy">
+                                </div>
+                                <div class="carousel-slide">
+                                    <img src="IMG/fnaf2.png" alt="Capture FNAF Minecraft vue 2" class="zoomable" loading="lazy">
+                                </div>
+                            </div>
+                            <div class="carousel-bar">
+                                <button type="button" class="carousel-btn carousel-prev" aria-label="Image précédente">&#8592;</button>
+                                <span class="carousel-counter">1 / 2</span>
+                                <button type="button" class="carousel-btn carousel-next" aria-label="Image suivante">&#8594;</button>
                             </div>
                         </div>
-                        <div class="mini-body">
+                        <div class="dev-body">
                             <span class="mono-tag">Python · Point &amp; Click · Fan-made</span>
                             <h3>FNAF Minecraft</h3>
                             <p>Jeu de survie point-and-click non commercial : caméras, gestion d'énergie et portes inspirés de Five Nights at Freddy's.</p>
-                            <a href="#contact" class="text-link" data-subject="Accès au projet FNAF Minecraft">Demander l'accès &#8594;</a>
+                            <br>
+                            <a href="https://gamejolt.com/games/fnafmcedition/918500">GAMEJOLT</a>
+                            <div class="card-actions">
+                                <a href="#contact" class="btn btn-ghost" data-subject="Accès au projet FNAF Minecraft">Demander l'accès &#8594;</a>
+                            </div>
                         </div>
                     </article>
                 </div>
-
-                <aside class="promo-strip">
-                    <div>
-                        <span class="mono-label">CRÉATION DE SITES WEB</span>
-                        <p>Besoin d'un site vitrine, d'un catalogue ou d'une page sur mesure à tarif étudiant ? Mon activité dédiée est en ligne sur <strong>AlexWebCreation</strong>.</p>
-                    </div>
-                    <a href="https://alexwebcreation.onrender.com" target="_blank" rel="noopener" class="btn btn-ghost btn-nowrap">Visiter AlexWebCreation &#8599;</a>
-                </aside>
             </div>
         </section>
 
@@ -396,13 +499,15 @@
                             </div>
                         </div>
 
-                        <div class="reviews-placeholder">
+                        <div id="reviews-list" class="reviews-grid"></div>
+
+                        <div class="reviews-placeholder" id="reviews-placeholder">
                             <span class="mono-label">ESPACE RETOURS</span>
-                            <p>Les premiers retours vérifiés apparaîtront ici. En attendant, laisse le tien juste à côté.</p>
+                            <p>Les premiers retours publiés apparaîtront ici. En attendant, laisse le tien juste à côté.</p>
                         </div>
                     </div>
 
-                    <form action="https://formspree.io/f/xwplyyoa" method="POST" id="review-form" class="form-card form-card-compact" data-async-form>
+                    <form action="https://formspree.io/f/xwplyyoa" method="POST" id="review-form" class="form-card form-card-compact" data-review-form>
                         <input type="hidden" name="form_type" value="Avis FluchInfo">
                         <input type="hidden" name="subject" value="Nouvel avis laissé sur FluchInfo">
 
@@ -439,7 +544,7 @@
                         </div>
 
                         <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off">
-                        <button type="submit" class="btn btn-ghost btn-full">Publier mon avis</button>
+                        <button type="submit" class="btn btn-primary btn-full">Publier mon avis</button>
                         <p class="form-status" aria-live="polite"></p>
                     </form>
                 </div>
