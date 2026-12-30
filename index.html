@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FluchInfo - Fluchot & Informatique </title>
+    <meta name="description", content="Fluchot & Informatique">
+    <meta name="keywords", content="FLuchot, Fluch, Fluchinformatique, FLuch, Informatique, Arduino, Python">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" defer></script>
+</head>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+    <script>
+        particlesJS("hero", {
+            "particles": {
+                "number": {"value": 80},
+                "size": {"value": 3},
+                "color": {"value": "#8d00ff"},
+                "move": {"speed": 2}
+            },
+            "interactivity": {
+                "events": {"onhover": {"enable": true, "mode": "repulse"}}
+            }
+        });
+    </script>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="neon-title">FluchInfo</h1>
+            <br>
+            <p style="color: rgb(203, 213, 255);" class="neon-subtitle">Fluchot - Informatique <br> société de recherche et création digitale</p>
+            <br>
+            <a href="#services" class="btn-glow">Découvrir</a> <a href="contact.html" class="btn-glow" style="margin-left: 10px;">Contacter</a>
+        </div>
+    </header>
+    <br>
+    <section id="services" class="container text-center my-5">
+        <div class="services-grid">
+            <div class="service-card" onclick="window.location.href='robotique.html'">
+                <div class="service-icon"><img src="IMG/robot.png" alt="Robotique" style="width: 100px;"></div>
+                <br>
+                <h3>Robotique</h3> 
+                <p>Création d'automates et systèmes intelligents.</p> 
+            </div>            
+            <div class="service-card" onclick="window.location.href='informatique.html'">
+                <div class="service-icon"><img src="IMG/code.png" alt="Développement"></div>
+                <br>
+                <h3>Projets Développement</h3>
+                <p>Applications web, logiciels et IA.</p>
+            </div>
+            <div class="service-card", onclick="window.location.href='litt.html'">
+                <div class="service-icon"><img src="IMG/book.png" alt="Exploration" style="width: 160px;"></div>
+                <br>
+                <h3>Exploration</h3>
+                <p>Analyse et production littéraire.</p>
+            </div>
+            <div class="service-card">
+                <div onclick="window.location.href='shop.html'">
+                <div class="service-icon"><img src="IMG/shop.webp" alt="Exploration" style="width: 160px;"></div>
+                <br>
+                <h3>Boutique</h3>
+                <p>Vente des projets Informatiques, Robotiques, Services & Préstation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <br><br><br><br>
+    <footer class="footer">
+        <p>&copy; 2025 FluchInfo - Tous droits réservés</p>
+    </footer>
+
+</body>
+</html>
