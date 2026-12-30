@@ -3,72 +3,467 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FluchInfo - Fluchot & Informatique </title>
-    <meta name="description", content="Fluchot & Informatique">
-    <meta name="keywords", content="FLuchot, Fluch, Fluchinformatique, FLuch, Informatique, Arduino, Python">
+    <title>FluchInfo — Robotique, Électronique &amp; Systèmes Embarqués</title>
+    <meta name="description" content="Portfolio et laboratoire de projets d'Axel Fluchot : robotique, animatronique, électronique embarquée et développement logiciel.">
+    <link rel="canonical" href="https://fluchinfo.onrender.com/">
+    <meta property="og:title" content="FluchInfo — Robotique &amp; Électronique">
+    <meta property="og:description" content="Projets robotiques, systèmes embarqués et conceptions d'Axel Fluchot.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://fluchinfo.onrender.com/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" defer></script>
 </head>
-    <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
-    <script>
-        particlesJS("hero", {
-            "particles": {
-                "number": {"value": 80},
-                "size": {"value": 3},
-                "color": {"value": "#8d00ff"},
-                "move": {"speed": 2}
-            },
-            "interactivity": {
-                "events": {"onhover": {"enable": true, "mode": "repulse"}}
-            }
-        });
-    </script>
-<body>
-    <header class="hero">
-        <div class="hero-content">
-            <h1 class="neon-title">FluchInfo</h1>
-            <br>
-            <p style="color: rgb(203, 213, 255);" class="neon-subtitle">Fluchot - Informatique <br> société de recherche et création digitale</p>
-            <br>
-            <a href="#services" class="btn-glow">Découvrir</a> <a href="contact.html" class="btn-glow" style="margin-left: 10px;">Contacter</a>
+<body id="top">
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#top" class="brand" aria-label="Accueil FluchInfo">
+                <img src="IMG/logo.png" alt="Logo FluchInfo" class="brand-logo" onerror="this.remove()">
+                <span class="brand-text">FLUCH<span>INFO</span></span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="site-nav" aria-label="Navigation principale">
+                <a href="#robotique">Robotique</a>
+                <a href="#informatique">Dev</a>
+                <a href="#youtube">YouTube</a>
+                <a href="#avis">Avis</a>
+                <a href="#contact" class="nav-cta">Contact</a>
+            </nav>
         </div>
     </header>
-    <br>
-    <section id="services" class="container text-center my-5">
-        <div class="services-grid">
-            <div class="service-card" onclick="window.location.href='robotique.html'">
-                <div class="service-icon"><img src="IMG/robot.png" alt="Robotique" style="width: 100px;"></div>
-                <br>
-                <h3>Robotique</h3> 
-                <p>Création d'automates et systèmes intelligents.</p> 
-            </div>            
-            <div class="service-card" onclick="window.location.href='informatique.html'">
-                <div class="service-icon"><img src="IMG/code.png" alt="Développement"></div>
-                <br>
-                <h3>Projets Développement</h3>
-                <p>Applications web, logiciels et IA.</p>
+
+    <main>
+        <section class="hero">
+            <div class="hero-grid-bg" aria-hidden="true"></div>
+            <div class="hero-glow" aria-hidden="true"></div>
+            <div class="container hero-layout">
+                <div class="hero-copy">
+                    <p class="eyebrow">Axel Fluchot · Dijon</p>
+                    <h1>Concevoir des machines qui <span class="accent-text">bougent</span> et répondent.</h1>
+                    <p class="hero-lead">
+                        Étudiant en 2<sup>e</sup> année de prépa ingénieur à ESEO Dijon (2<sup>e</sup> de promotion) et sélectionné aux WorldSkills en électronique. Ici, je documente mes prototypes robotiques, mes cartes embarquées et quelques outils logiciels.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#robotique" class="btn btn-primary">Voir les projets</a>
+                        <a href="#contact" class="btn btn-ghost">Me contacter</a>
+                    </div>
+                </div>
+
+                <aside class="hero-panel" aria-label="Repères rapides">
+                    <div class="panel-row">
+                        <span class="mono-label">CHANTIER ACTIF</span>
+                        <span class="panel-value">Humanoïde animatronique (~1,70 m)</span>
+                    </div>
+                    <div class="panel-row">
+                        <span class="mono-label">DOMAINES</span>
+                        <span class="panel-value">Mécatronique · ESP32 · Impression 3D</span>
+                    </div>
+                    <div class="panel-row">
+                        <span class="mono-label">PARCOURS</span>
+                        <span class="panel-value">ESEO Dijon · WorldSkills Électronique</span>
+                    </div>
+                    <div class="panel-row panel-row-status">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span class="mono-label">DISPONIBLE POUR COLLABORATIONS &amp; PROJETS</span>
+                    </div>
+                </aside>
             </div>
-            <div class="service-card", onclick="window.location.href='litt.html'">
-                <div class="service-icon"><img src="IMG/book.png" alt="Exploration" style="width: 160px;"></div>
-                <br>
-                <h3>Exploration</h3>
-                <p>Analyse et production littéraire.</p>
-            </div>
-            <div class="service-card">
-                <div onclick="window.location.href='shop.html'">
-                <div class="service-icon"><img src="IMG/shop.webp" alt="Exploration" style="width: 160px;"></div>
-                <br>
-                <h3>Boutique</h3>
-                <p>Vente des projets Informatiques, Robotiques, Services & Préstation</p>
+        </section>
+
+        <section id="robotique" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-index">01</span>
+                    <div>
+                        <h2>Robotique &amp; Mécatronique</h2>
+                        <p class="section-sub">Conception mécanique, impression 3D, pilotage servo et électronique embarquée.</p>
+                    </div>
+                </div>
+
+                <article class="project-featured">
+                    <div class="featured-visual" aria-label="Projet animatronique en cours">
+                        <div class="blueprint-frame">
+                            <div class="blueprint-meta">
+                                <span>SPEC // HUM-170</span>
+                                <span class="badge badge-progress">En cours</span>
+                            </div>
+                            <svg class="schematic-svg" viewBox="0 0 280 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <rect x="20" y="16" width="240" height="188" stroke="rgba(203,213,255,0.16)" stroke-dasharray="4 4"/>
+                                <circle cx="140" cy="68" r="34" stroke="#8d00ff" stroke-width="1.5"/>
+                                <circle cx="127" cy="62" r="5" stroke="#cbd5ff" stroke-width="1.2"/>
+                                <circle cx="153" cy="62" r="5" stroke="#cbd5ff" stroke-width="1.2"/>
+                                <line x1="128" y1="82" x2="152" y2="82" stroke="#cbd5ff" stroke-width="1.2"/>
+                                <line x1="140" y1="102" x2="140" y2="128" stroke="#004e92" stroke-width="2"/>
+                                <line x1="88" y1="128" x2="192" y2="128" stroke="#8d00ff" stroke-width="1.5"/>
+                                <line x1="88" y1="128" x2="72" y2="184" stroke="rgba(203,213,255,0.55)" stroke-width="1.5"/>
+                                <line x1="192" y1="128" x2="208" y2="184" stroke="rgba(203,213,255,0.55)" stroke-width="1.5"/>
+                                <rect x="114" y="128" width="52" height="62" stroke="#004e92" stroke-width="1.5"/>
+                                <circle cx="88" cy="128" r="4" fill="#8d00ff"/>
+                                <circle cx="192" cy="128" r="4" fill="#8d00ff"/>
+                                <circle cx="140" cy="115" r="3" fill="#cbd5ff"/>
+                            </svg>
+                            <div class="blueprint-footer">
+                                <span>CHÂSSIS 1:1</span>
+                                <span>TÊTE 21 SERVOS</span>
+                                <span>ESP32 + PCA9685</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="featured-body">
+                        <div class="meta-line">
+                            <span class="mono-tag">PROJET PHARE</span>
+                            <span class="mono-tag">2026 — 2027</span>
+                        </div>
+                        <h3>Robot animatronique humanoïde</h3>
+                        <p>
+                            Fabrication complète d'un robot taille réelle (~1,70 m) : squelette imprimé en 3D, tête articulée à 21 servomoteurs (yeux, paupières, expressions), bras, mains et bassin motorisés. Gestion de puissance régulée en 6 V forte intensité et pilotage par ESP32 et cartes PCA9685.
+                        </p>
+                        <ul class="spec-list">
+                            <li><strong>Échelle</strong><span>~1,70 m</span></li>
+                            <li><strong>Actionneurs</strong><span>MG90S métal / MG996R</span></li>
+                            <li><strong>Contrôle</strong><span>ESP32 · I2C PCA9685</span></li>
+                            <li><strong>Documentation</strong><span>Série vidéo à venir</span></li>
+                        </ul>
+                        <div class="card-actions">
+                            <a href="#youtube" class="btn btn-primary">Suivre la fabrication</a>
+                            <a href="#contact" class="btn btn-ghost" data-subject="Question sur le robot animatronique">En discuter</a>
+                        </div>
+                    </div>
+                </article>
+
+                <div class="projects-stack">
+                    <article class="project-row">
+                        <div class="carousel" data-carousel>
+                            <div class="carousel-stage">
+                                <div class="carousel-slide is-active">
+                                    <img src="insta/1.png" alt="Décor animé Poppy Playtime vue 1" class="zoomable" loading="lazy">
+                                </div>
+                                <div class="carousel-slide">
+                                    <video src="insta/2.mp4" controls playsinline preload="metadata"></video>
+                                </div>
+                                <div class="carousel-slide">
+                                    <img src="insta/3.png" alt="Décor animé Poppy Playtime vue 2" class="zoomable" loading="lazy">
+                                </div>
+                                <div class="carousel-slide">
+                                    <video src="insta/4.mp4" controls playsinline preload="metadata"></video>
+                                </div>
+                                <div class="carousel-slide">
+                                    <img src="insta/5.png" alt="Décor animé Poppy Playtime vue 3" class="zoomable" loading="lazy">
+                                </div>
+                                <div class="carousel-slide">
+                                    <video src="insta/6.mp4" controls playsinline preload="metadata"></video>
+                                </div>
+                                <div class="carousel-slide">
+                                    <img src="insta/7.png" alt="Décor animé Poppy Playtime vue 4" class="zoomable" loading="lazy">
+                                </div>
+                                <div class="carousel-slide">
+                                    <img src="insta/8.png" alt="Décor animé Poppy Playtime vue 5" class="zoomable" loading="lazy">
+                                </div>
+                                <div class="carousel-slide">
+                                    <img src="insta/9.png" alt="Décor animé Poppy Playtime vue 6" class="zoomable" loading="lazy">
+                                </div>
+                                <div class="carousel-slide">
+                                    <img src="insta/10.jpg" alt="Décor animé Poppy Playtime vue 7" class="zoomable" loading="lazy">
+                                </div>
+                            </div>
+                            <div class="carousel-bar">
+                                <button type="button" class="carousel-btn carousel-prev" aria-label="Média précédent">&#8592;</button>
+                                <span class="carousel-counter">1 / 10</span>
+                                <button type="button" class="carousel-btn carousel-next" aria-label="Média suivant">&#8594;</button>
+                            </div>
+                        </div>
+
+                        <div class="project-info">
+                            <div class="meta-line">
+                                <span class="badge badge-available">Disponible · 350 €</span>
+                                <span class="mono-tag">DÉCOR MOTORISÉ</span>
+                            </div>
+                            <h3>Décor animé — Poppy Playtime</h3>
+                            <p>
+                                Maquette interactive et motorisée inspirée de l'univers Poppy Playtime. Intégration d'éléments mécaniques animés et d'effets lumineux synchronisés pour reproduire l'ambiance du jeu en volume physique.
+                            </p>
+                            <div class="tech-tags">
+                                <span>Motorisation</span>
+                                <span>Éclairage LED</span>
+                                <span>Décors 3D</span>
+                            </div>
+                            <div class="card-actions">
+                                <a href="https://www.vinted.fr/items/7029425645-decor-anime-de-lunivers-poppy-playtime" target="_blank" rel="noopener" class="btn btn-primary">Voir l'annonce</a>
+                                <a href="#contact" class="btn btn-ghost" data-subject="Décor animé Poppy Playtime">Poser une question</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-row project-row-reverse">
+                        <div class="carousel" data-carousel>
+                            <div class="carousel-stage">
+                                <div class="carousel-slide is-active">
+                                    <img src="IMG/piano.jpg" alt="Electro-Piano vue générale" class="zoomable" loading="lazy">
+                                </div>
+                                <div class="carousel-slide">
+                                    <img src="IMG/piano2.jpg" alt="Electro-Piano détails mécaniques" class="zoomable" loading="lazy">
+                                </div>
+                                <div class="carousel-slide">
+                                    <img src="IMG/piano3.jpg.png" alt="Electro-Piano électronique interne" class="zoomable" loading="lazy">
+                                </div>
+                            </div>
+                            <div class="carousel-bar">
+                                <button type="button" class="carousel-btn carousel-prev" aria-label="Image précédente">&#8592;</button>
+                                <span class="carousel-counter">1 / 3</span>
+                                <button type="button" class="carousel-btn carousel-next" aria-label="Image suivante">&#8594;</button>
+                            </div>
+                        </div>
+
+                        <div class="project-info">
+                            <div class="meta-line">
+                                <span class="badge badge-sold">Vendu · 150 €</span>
+                                <span class="mono-tag">AUTOMATISME</span>
+                            </div>
+                            <h3>Electro-Piano</h3>
+                            <p>
+                                Piano automatisé capable de jouer plusieurs morceaux programmés et transférés depuis un ordinateur. Prototype complet combinant actionneurs mécaniques, commande embarquée et interface de chargement des séquences.
+                            </p>
+                            <div class="tech-tags">
+                                <span>Arduino</span>
+                                <span>Actionneurs</span>
+                                <span>Séquencement PC</span>
+                            </div>
+                            <div class="card-actions">
+                                <a href="docs/FICHE PROJET ELECTRO-PIANO.pdf" target="_blank" rel="noopener" class="btn btn-primary">Lire le rapport PDF</a>
+                            </div>
+                        </div>
+                    </article>
                 </div>
             </div>
+        </section>
+
+        <section id="informatique" class="section section-compact">
+            <div class="container">
+                <div class="section-head section-head-sm">
+                    <span class="section-index">02</span>
+                    <div>
+                        <h2>Projets Informatiques</h2>
+                        <p class="section-sub">Archives logicielles et jeux développés en Python.</p>
+                    </div>
+                </div>
+
+                <div class="mini-grid">
+                    <article class="mini-card">
+                        <div class="mini-media">
+                            <img src="IMG/GM1.jpg" alt="Capture Game-Master" class="zoomable mini-main-img" loading="lazy">
+                            <div class="mini-thumbs">
+                                <button type="button" class="is-active" data-preview="IMG/GM1.jpg" aria-label="Vue 1"></button>
+                                <button type="button" data-preview="IMG/GM2.jpg" aria-label="Vue 2"></button>
+                                <button type="button" data-preview="IMG/GM3.jpg" aria-label="Vue 3"></button>
+                            </div>
+                        </div>
+                        <div class="mini-body">
+                            <span class="mono-tag">Python 3.12 · Pygame · SQLite</span>
+                            <h3>Game-Master</h3>
+                            <p>Collection de mini-jeux avec gestion de profils locaux (base SQLite) et personnalisation par fichiers texte.</p>
+                            <a href="#contact" class="text-link" data-subject="Accès au projet Game-Master">Demander l'accès &#8594;</a>
+                        </div>
+                    </article>
+
+                    <article class="mini-card">
+                        <div class="mini-media">
+                            <img src="IMG/fnaf1.png" alt="Capture FNAF Minecraft" class="zoomable mini-main-img" loading="lazy">
+                            <div class="mini-thumbs">
+                                <button type="button" class="is-active" data-preview="IMG/fnaf1.png" aria-label="Vue 1"></button>
+                                <button type="button" data-preview="IMG/fnaf2.png" aria-label="Vue 2"></button>
+                            </div>
+                        </div>
+                        <div class="mini-body">
+                            <span class="mono-tag">Python · Point &amp; Click · Fan-made</span>
+                            <h3>FNAF Minecraft</h3>
+                            <p>Jeu de survie point-and-click non commercial : caméras, gestion d'énergie et portes inspirés de Five Nights at Freddy's.</p>
+                            <a href="#contact" class="text-link" data-subject="Accès au projet FNAF Minecraft">Demander l'accès &#8594;</a>
+                        </div>
+                    </article>
+                </div>
+
+                <aside class="promo-strip">
+                    <div>
+                        <span class="mono-label">CRÉATION DE SITES WEB</span>
+                        <p>Besoin d'un site vitrine, d'un catalogue ou d'une page sur mesure à tarif étudiant ? Mon activité dédiée est en ligne sur <strong>AlexWebCreation</strong>.</p>
+                    </div>
+                    <a href="https://alexwebcreation.onrender.com" target="_blank" rel="noopener" class="btn btn-ghost btn-nowrap">Visiter AlexWebCreation &#8599;</a>
+                </aside>
+            </div>
+        </section>
+
+        <section id="youtube" class="section">
+            <div class="container">
+                <div class="youtube-card">
+                    <div class="youtube-copy">
+                        <div class="meta-line">
+                            <span class="section-index inline-index">03</span>
+                            <span class="badge badge-progress">Bientôt disponible</span>
+                        </div>
+                        <h2>La chaîne YouTube arrive.</h2>
+                        <p>
+                            Toute la fabrication du robot animatronique sera documentée en vidéo : conception 3D, impression, câblage de puissance, premiers tests moteurs et galères d'atelier sans filtre.
+                        </p>
+                        <div class="card-actions">
+                            <span class="btn btn-disabled">Chaîne en préparation</span>
+                            <a href="#contact" class="btn btn-ghost" data-subject="Prévenir à l'ouverture de la chaîne YouTube">Me prévenir au lancement</a>
+                        </div>
+                    </div>
+
+                    <div class="youtube-preview" aria-hidden="true">
+                        <div class="yt-frame">
+                            <span class="yt-rec">REC // ÉP. 01</span>
+                            <div class="yt-play">
+                                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M8 5v14l11-7z"/>
+                                </svg>
+                            </div>
+                            <span class="yt-caption">CONSTRUCTION D'UN HUMANOÏDE · 1:1</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section section-contact">
+            <div class="container">
+                <div class="contact-layout">
+                    <div class="contact-info">
+                        <span class="section-index">04</span>
+                        <h2>Un projet, une question ou une collaboration ?</h2>
+                        <p class="section-sub">
+                            Écris-moi directement par e-mail ou via le formulaire. Je réponds pour les projets techniques, les échanges autour de la robotique et les demandes de contact.
+                        </p>
+
+                        <div class="email-box">
+                            <span class="mono-label">E-MAIL DIRECT</span>
+                            <div class="email-row">
+                                <a href="mailto:axel.fluchot.pro@gmail.com" class="email-link">axel.fluchot.pro@gmail.com</a>
+                                <button type="button" class="copy-btn" data-copy="axel.fluchot.pro@gmail.com">Copier</button>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="https://github.com/AxelF52" target="_blank" rel="noopener">GitHub</a>
+                            <a href="https://www.malt.fr/profile/axelfluchot" target="_blank" rel="noopener">Malt</a>
+                            <a href="https://alexwebcreation.onrender.com" target="_blank" rel="noopener">AlexWebCreation</a>
+                        </div>
+                    </div>
+
+                    <form action="https://formspree.io/f/xwplyyoa" method="POST" id="contact-form" class="form-card" data-async-form>
+                        <input type="hidden" name="form_type" value="Contact FluchInfo">
+                        <div class="form-group">
+                            <label for="contact-name">Nom ou pseudo</label>
+                            <input type="text" id="contact-name" name="name" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Votre e-mail</label>
+                            <input type="email" id="contact-email" name="email" placeholder="vous@exemple.fr" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-subject">Objet</label>
+                            <input type="text" id="contact-subject" name="subject" placeholder="Sujet de votre message" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" name="message" rows="5" placeholder="Décrivez votre message..." required></textarea>
+                        </div>
+                        <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off">
+                        <button type="submit" class="btn btn-primary btn-full">Envoyer le message</button>
+                        <p class="form-status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="avis" class="section section-reviews">
+            <div class="container">
+                <div class="reviews-layout">
+                    <div class="reviews-feed">
+                        <div class="section-head section-head-sm">
+                            <span class="section-index">05</span>
+                            <div>
+                                <h2>Avis &amp; Commentaires</h2>
+                                <p class="section-sub">Laisse une note et un retour sur un projet, un prototype ou une réalisation.</p>
+                            </div>
+                        </div>
+
+                        <div class="reviews-placeholder">
+                            <span class="mono-label">ESPACE RETOURS</span>
+                            <p>Les premiers retours vérifiés apparaîtront ici. En attendant, laisse le tien juste à côté.</p>
+                        </div>
+                    </div>
+
+                    <form action="https://formspree.io/f/xwplyyoa" method="POST" id="review-form" class="form-card form-card-compact" data-async-form>
+                        <input type="hidden" name="form_type" value="Avis FluchInfo">
+                        <input type="hidden" name="subject" value="Nouvel avis laissé sur FluchInfo">
+
+                        <div class="form-group">
+                            <span class="field-label">Note</span>
+                            <div class="star-rating" role="radiogroup" aria-label="Note sur 5">
+                                <input type="radio" name="note" id="star5" value="5" required>
+                                <label for="star5" title="5 sur 5">&#9733;</label>
+                                <input type="radio" name="note" id="star4" value="4">
+                                <label for="star4" title="4 sur 5">&#9733;</label>
+                                <input type="radio" name="note" id="star3" value="3">
+                                <label for="star3" title="3 sur 5">&#9733;</label>
+                                <input type="radio" name="note" id="star2" value="2">
+                                <label for="star2" title="2 sur 5">&#9733;</label>
+                                <input type="radio" name="note" id="star1" value="1">
+                                <label for="star1" title="1 sur 5">&#9733;</label>
+                            </div>
+                        </div>
+
+                        <div class="form-split">
+                            <div class="form-group">
+                                <label for="review-name">Votre nom</label>
+                                <input type="text" id="review-name" name="name" placeholder="Prénom ou pseudo" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="review-project">Projet concerné</label>
+                                <input type="text" id="review-project" name="project" placeholder="Ex. Electro-Piano" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="review-message">Commentaire</label>
+                            <textarea id="review-message" name="message" rows="3" placeholder="Votre retour..."></textarea>
+                        </div>
+
+                        <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off">
+                        <button type="submit" class="btn btn-ghost btn-full">Publier mon avis</button>
+                        <p class="form-status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 FluchInfo — Axel Fluchot</p>
+            <div class="footer-links">
+                <a href="#robotique">Robotique</a>
+                <a href="#informatique">Dev</a>
+                <a href="#contact">Contact</a>
+                <a href="https://alexwebcreation.onrender.com" target="_blank" rel="noopener">AlexWebCreation</a>
+            </div>
         </div>
-    </section>
-    <br><br><br><br>
-    <footer class="footer">
-        <p>&copy; 2025 FluchInfo - Tous droits réservés</p>
     </footer>
 
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Aperçu agrandi" hidden>
+        <button type="button" class="lightbox-close" aria-label="Fermer">&times;</button>
+        <img id="lightbox-img" src="" alt="">
+    </div>
+
+    <script src="script.js" defer></script>
 </body>
 </html>
