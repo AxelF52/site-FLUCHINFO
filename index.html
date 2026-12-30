@@ -276,12 +276,12 @@
 
                         <div class="project-info">
                             <div class="meta-line">
-                                <span class="badge badge-progress">Prototype réalisé</span>
+                                <span class="badge badge-available">Réalisé · Juin 2026</span>
                                 <span class="mono-tag">BRAS 4 AXES</span>
                             </div>
                             <h3>ARMUNO</h3>
                             <p>
-                                Bras robotique à 4 axes conçu et réalisé intégralement en solo : modélisation 3D sous Blender, impression des pièces, pilotage de quatre servomoteurs SG90 par Arduino Uno et double joystick analogique, mis en scène sur un diorama de convoyeur d'entrepôt.
+                                Bras robotique à 4 axes conçu et réalisé intégralement en solo : modélisation 3D sous Blender, impression des pièces, pilotage de quatre servomoteurs SG90 par Arduino Uno et double joystick analogique, mis en scène sur une ligne d'assemblage d'entrepôt.
                             </p>
                             <div class="tech-tags">
                                 <span>Arduino Uno</span>
@@ -289,6 +289,7 @@
                                 <span>Blender · 3D</span>
                             </div>
                             <div class="card-actions">
+                                <a href="docs/Rapport%20ARMUNO.pdf" target="_blank" rel="noopener" class="btn btn-primary">Lire le rapport PDF</a>
                                 <a href="#contact" class="btn btn-ghost" data-subject="Question sur le projet ARMUNO">En savoir plus</a>
                             </div>
                         </div>
@@ -311,19 +312,20 @@
 
                         <div class="project-info">
                             <div class="meta-line">
-                                <span class="badge badge-progress">Documentation en cours</span>
-                                <span class="mono-tag">PROJET HARDWARE</span>
+                                <span class="badge badge-available">Validé · Octobre 2026</span>
+                                <span class="mono-tag">PDU 12 V / 10 A</span>
                             </div>
-                            <h3>PUD</h3>
+                            <h3>PUD — Unité de distribution d'énergie sécurisée</h3>
                             <p>
-                                Prototype électronique et mécanique — description détaillée et fiche technique à compléter.
+                                Boîtier de redistribution 12 V / 10 A vers 6 sorties pour servomoteurs, conçu pour éliminer le brown-out d'une carte Arduino. Intègre un fusible 10 A, un relais JD1912 (40 A), un MOSFET IRLZ44N, un arrêt d'urgence NF à sécurité positive (coupure mesurée à 34 ms) et du câblage 16 AWG. Schéma KiCad et coût total de 45 € hors alimentation. Validé 15 min en charge sous ~4 A (11,98 V en moyenne) ; capteur INA219 prévu en évolution.
                             </p>
                             <div class="tech-tags">
-                                <span>Électronique</span>
-                                <span>Mécanique</span>
-                                <span>Prototype</span>
+                                <span>12 V / 10 A</span>
+                                <span>JD1912 · IRLZ44N</span>
+                                <span>KiCad · 16 AWG</span>
                             </div>
                             <div class="card-actions">
+                                <a href="docs/CR%20-%20Power%20Distribution%20Unit%20(C2)%20(1).pdf" target="_blank" rel="noopener" class="btn btn-primary">Lire le rapport PDF</a>
                                 <a href="#contact" class="btn btn-ghost" data-subject="Question sur le projet PUD">En savoir plus</a>
                             </div>
                         </div>
@@ -392,8 +394,7 @@
                             <span class="mono-tag">Python · Point &amp; Click · Fan-made</span>
                             <h3>FNAF Minecraft</h3>
                             <p>Jeu de survie point-and-click non commercial : caméras, gestion d'énergie et portes inspirés de Five Nights at Freddy's.</p>
-                            <br>
-                            <a href="https://gamejolt.com/games/fnafmcedition/918500">GAMEJOLT</a>
+                            <a href="https://gamejolt.com/games/fnafmcedition/918500">Voir sur GAMEJOLT</a>
                             <div class="card-actions">
                                 <a href="#contact" class="btn btn-ghost" data-subject="Accès au projet FNAF Minecraft">Demander l'accès &#8594;</a>
                             </div>
@@ -481,70 +482,6 @@
                         </div>
                         <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off">
                         <button type="submit" class="btn btn-primary btn-full">Envoyer le message</button>
-                        <p class="form-status" aria-live="polite"></p>
-                    </form>
-                </div>
-            </div>
-        </section>
-
-        <section id="avis" class="section section-reviews">
-            <div class="container">
-                <div class="reviews-layout">
-                    <div class="reviews-feed">
-                        <div class="section-head section-head-sm">
-                            <span class="section-index">05</span>
-                            <div>
-                                <h2>Avis &amp; Commentaires</h2>
-                                <p class="section-sub">Laisse une note et un retour sur un projet, un prototype ou une réalisation.</p>
-                            </div>
-                        </div>
-
-                        <div id="reviews-list" class="reviews-grid"></div>
-
-                        <div class="reviews-placeholder" id="reviews-placeholder">
-                            <span class="mono-label">ESPACE RETOURS</span>
-                            <p>Les premiers retours publiés apparaîtront ici. En attendant, laisse le tien juste à côté.</p>
-                        </div>
-                    </div>
-
-                    <form action="https://formspree.io/f/xwplyyoa" method="POST" id="review-form" class="form-card form-card-compact" data-review-form>
-                        <input type="hidden" name="form_type" value="Avis FluchInfo">
-                        <input type="hidden" name="subject" value="Nouvel avis laissé sur FluchInfo">
-
-                        <div class="form-group">
-                            <span class="field-label">Note</span>
-                            <div class="star-rating" role="radiogroup" aria-label="Note sur 5">
-                                <input type="radio" name="note" id="star5" value="5" required>
-                                <label for="star5" title="5 sur 5">&#9733;</label>
-                                <input type="radio" name="note" id="star4" value="4">
-                                <label for="star4" title="4 sur 5">&#9733;</label>
-                                <input type="radio" name="note" id="star3" value="3">
-                                <label for="star3" title="3 sur 5">&#9733;</label>
-                                <input type="radio" name="note" id="star2" value="2">
-                                <label for="star2" title="2 sur 5">&#9733;</label>
-                                <input type="radio" name="note" id="star1" value="1">
-                                <label for="star1" title="1 sur 5">&#9733;</label>
-                            </div>
-                        </div>
-
-                        <div class="form-split">
-                            <div class="form-group">
-                                <label for="review-name">Votre nom</label>
-                                <input type="text" id="review-name" name="name" placeholder="Prénom ou pseudo" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="review-project">Projet concerné</label>
-                                <input type="text" id="review-project" name="project" placeholder="Ex. Electro-Piano" required>
-                            </div>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="review-message">Commentaire</label>
-                            <textarea id="review-message" name="message" rows="3" placeholder="Votre retour..."></textarea>
-                        </div>
-
-                        <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off">
-                        <button type="submit" class="btn btn-primary btn-full">Publier mon avis</button>
                         <p class="form-status" aria-live="polite"></p>
                     </form>
                 </div>
