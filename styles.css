@@ -84,6 +84,7 @@ h3 {
 }
 
 .section[id],
+.project-featured[id],
 .project-row[id],
 .dev-card[id] {
     scroll-margin-top: 88px;
@@ -368,6 +369,14 @@ h3 {
 .discover-title {
     font-size: 1.25rem;
     margin: 2px 0 0;
+}
+
+.discover-title a {
+    transition: color 0.15s ease;
+}
+
+.discover-title a:hover {
+    color: var(--soft);
 }
 
 .discover-desc {

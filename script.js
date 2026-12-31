@@ -55,16 +55,15 @@ document.addEventListener("DOMContentLoaded", () => {
     const heroTag = document.getElementById("hero-project-tag");
     const heroTitle = document.getElementById("hero-project-title");
     const heroDesc = document.getElementById("hero-project-desc");
-    const heroCta = document.getElementById("hero-project-cta");
     const heroShuffle = document.getElementById("hero-shuffle");
 
-    if (heroLink && heroImg && heroTag && heroTitle && heroDesc && heroCta) {
+    if (heroLink && heroImg && heroTag && heroTitle && heroDesc) {
         let currentIdx = -1;
 
         const renderDiscover = (idx) => {
             const p = discoverProjects[idx];
             heroLink.href = p.href;
-            heroCta.href = p.href;
+            heroTitle.href = p.href;
             heroImg.src = p.img;
             heroImg.alt = p.alt;
             heroTag.textContent = p.tag;
