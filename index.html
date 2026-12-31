@@ -55,26 +55,26 @@
                     </div>
                 </div>
 
-                <aside class="hero-showcase" aria-label="Aperçu d'une réalisation et repères">
-                    <div class="hero-photo-wrap">
-                        <img src="IMG/ARMUNO1.png" alt="Bras robotique 4 axes ARMUNO" class="hero-photo zoomable">
-                        <div class="hero-photo-caption">
-                            <span>ARMUNO · BRAS ROBOTIQUE 4 AXES</span>
-                            <span class="caption-badge">ESEO · 2026</span>
-                        </div>
-                    </div>
-                    <div class="hero-specs">
-                        <div class="panel-row">
-                            <span class="mono-label">CHANTIER ACTIF</span>
-                            <span class="panel-value">Humanoïde animatronique (~1,70 m)</span>
-                        </div>
-                        <div class="panel-row">
-                            <span class="mono-label">PARCOURS</span>
-                            <span class="panel-value">ESEO Dijon · WorldSkills Électronique</span>
-                        </div>
-                        <div class="panel-row panel-row-status">
+                <aside class="hero-showcase" id="hero-discover" aria-label="Projet robotique à découvrir">
+                    <div class="discover-top">
+                        <span class="discover-label">
                             <span class="status-dot" aria-hidden="true"></span>
-                            <span class="mono-label">DISPONIBLE POUR COLLABORATIONS &amp; PROJETS</span>
+                            À DÉCOUVRIR
+                        </span>
+                        <button type="button" class="shuffle-btn" id="hero-shuffle" title="Afficher un autre projet">
+                            Autre projet &#8635;
+                        </button>
+                    </div>
+                    <a href="#projet-armuno" class="discover-photo-link" id="hero-project-link">
+                        <img src="IMG/ARMUNO1.png" alt="Bras robotique ARMUNO" class="hero-photo" id="hero-project-img">
+                    </a>
+                    <div class="discover-body">
+                        <span class="mono-tag" id="hero-project-tag">BRAS 4 AXES · JUIN 2026</span>
+                        <h2 class="discover-title" id="hero-project-title">ARMUNO</h2>
+                        <p class="discover-desc" id="hero-project-desc">Bras robotique 4 axes modélisé sous Blender, piloté par Arduino Uno et double joystick.</p>
+                        <div class="discover-foot">
+                            <span class="mono-label">CHANTIER : HUMANOÏDE ~1,70 M</span>
+                            <a href="#projet-armuno" class="discover-cta" id="hero-project-cta">Voir le projet &#8594;</a>
                         </div>
                     </div>
                 </aside>
@@ -144,7 +144,7 @@
                 </article>
 
                 <div class="projects-stack">
-                    <article class="project-row">
+                    <article class="project-row" id="projet-poppy">
                         <div class="carousel" data-carousel>
                             <div class="carousel-stage">
                                 <div class="carousel-slide is-active">
@@ -206,7 +206,7 @@
                         </div>
                     </article>
 
-                    <article class="project-row project-row-reverse">
+                    <article class="project-row project-row-reverse" id="projet-piano">
                         <div class="carousel" data-carousel>
                             <div class="carousel-stage">
                                 <div class="carousel-slide is-active">
@@ -249,7 +249,7 @@
                         </div>
                     </article>
 
-                    <article class="project-row">
+                    <article class="project-row" id="projet-armuno">
                         <div class="carousel" data-carousel>
                             <div class="carousel-stage">
                                 <div class="carousel-slide is-active">
@@ -296,7 +296,7 @@
                         </div>
                     </article>
 
-                    <article class="project-row project-row-reverse">
+                    <article class="project-row project-row-reverse" id="projet-pdu">
                         <div class="carousel" data-carousel>
                             <div class="carousel-stage">
                                 <div class="carousel-slide is-active">

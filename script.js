@@ -15,6 +15,76 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
+    const discoverProjects = [
+        {
+            href: "#projet-poppy",
+            img: "insta/1.png",
+            alt: "Décor animé Poppy Playtime",
+            tag: "DÉCOR MOTORISÉ · AOÛT 2025",
+            title: "Décor animé — Poppy Playtime",
+            desc: "Maquette interactive non commerciale : 4 servomoteurs SG90, audio DFPlayer Mini et Arduino Uno."
+        },
+        {
+            href: "#projet-piano",
+            img: "IMG/piano.jpg",
+            alt: "Electro-Piano automatisé",
+            tag: "AUTOMATISME · VENDU",
+            title: "Electro-Piano",
+            desc: "Piano automatisé jouant des morceaux programmés et transférés depuis un ordinateur."
+        },
+        {
+            href: "#projet-armuno",
+            img: "IMG/ARMUNO1.png",
+            alt: "Bras robotique ARMUNO",
+            tag: "BRAS 4 AXES · JUIN 2026",
+            title: "ARMUNO",
+            desc: "Bras robotique 4 axes modélisé sous Blender, piloté par Arduino Uno et double joystick."
+        },
+        {
+            href: "#projet-pdu",
+            img: "IMG/PUD1.png",
+            alt: "Unité de distribution d'énergie PDU",
+            tag: "PDU 12 V / 10 A · OCT. 2026",
+            title: "PDU — Distribution d'énergie",
+            desc: "Boîtier isolant à 6 sorties sécurisé par relais JD1912, MOSFET IRLZ44N et arrêt d'urgence NF."
+        }
+    ];
+
+    const heroLink = document.getElementById("hero-project-link");
+    const heroImg = document.getElementById("hero-project-img");
+    const heroTag = document.getElementById("hero-project-tag");
+    const heroTitle = document.getElementById("hero-project-title");
+    const heroDesc = document.getElementById("hero-project-desc");
+    const heroCta = document.getElementById("hero-project-cta");
+    const heroShuffle = document.getElementById("hero-shuffle");
+
+    if (heroLink && heroImg && heroTag && heroTitle && heroDesc && heroCta) {
+        let currentIdx = -1;
+
+        const renderDiscover = (idx) => {
+            const p = discoverProjects[idx];
+            heroLink.href = p.href;
+            heroCta.href = p.href;
+            heroImg.src = p.img;
+            heroImg.alt = p.alt;
+            heroTag.textContent = p.tag;
+            heroTitle.textContent = p.title;
+            heroDesc.textContent = p.desc;
+            currentIdx = idx;
+        };
+
+        const pickRandom = () => {
+            let next = Math.floor(Math.random() * discoverProjects.length);
+            if (discoverProjects.length > 1 && next === currentIdx) {
+                next = (next + 1) % discoverProjects.length;
+            }
+            renderDiscover(next);
+        };
+
+        pickRandom();
+        if (heroShuffle) heroShuffle.addEventListener("click", pickRandom);
+    }
+
     const lightbox = document.getElementById("lightbox");
     const lightboxImg = document.getElementById("lightbox-img");
     const lightboxClose = lightbox ? lightbox.querySelector(".lightbox-close") : null;

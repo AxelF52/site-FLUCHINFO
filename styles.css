@@ -77,6 +77,11 @@ h3 {
     margin: 0 auto;
 }
 
+.section[id],
+.project-row[id] {
+    scroll-margin-top: 88px;
+}
+
 .site-header {
     position: sticky;
     top: 0;
@@ -162,7 +167,7 @@ h3 {
 .hero {
     position: relative;
     overflow: hidden;
-    padding: 84px 0 80px;
+    padding: 76px 0 72px;
     border-bottom: 1px solid var(--border);
 }
 
@@ -190,7 +195,7 @@ h3 {
 .hero-layout {
     position: relative;
     display: grid;
-    grid-template-columns: 1.15fr 0.95fr;
+    grid-template-columns: 1.15fr 0.92fr;
     gap: 52px;
     align-items: center;
 }
@@ -281,63 +286,112 @@ h3 {
 .hero-showcase {
     background: var(--surface);
     border: 1px solid var(--border);
+    border-top: 2px solid var(--violet);
     overflow: hidden;
+    display: flex;
+    flex-direction: column;
 }
 
-.hero-photo-wrap {
+.discover-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 16px;
+    background: #0d0d14;
+    border-bottom: 1px solid var(--border);
+}
+
+.discover-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    color: var(--soft);
+}
+
+.shuffle-btn {
+    padding: 5px 10px;
+    background: var(--surface-alt);
+    color: var(--muted);
+    border-radius: 3px;
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.shuffle-btn:hover {
+    background: rgba(141, 0, 255, 0.28);
+    color: #fff;
+}
+
+.discover-photo-link {
+    display: block;
+    overflow: hidden;
     background: #050508;
     border-bottom: 1px solid var(--border);
 }
 
 .hero-photo {
     width: 100%;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 16 / 10;
     object-fit: cover;
     object-position: center;
+    transition: transform 0.35s ease;
 }
 
-.hero-photo-caption {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    padding: 10px 18px;
-    background: #0d0d14;
-    border-top: 1px solid var(--border);
-    font-family: var(--font-mono);
-    font-size: 0.68rem;
-    letter-spacing: 0.08em;
-    color: var(--soft);
+.discover-photo-link:hover .hero-photo {
+    transform: scale(1.03);
 }
 
-.caption-badge {
-    color: var(--muted);
-}
-
-.hero-specs {
+.discover-body {
     padding: 18px 20px;
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 6px;
 }
 
-.panel-row {
+.discover-title {
+    font-size: 1.25rem;
+    margin: 2px 0 0;
+}
+
+.discover-desc {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--muted);
+    line-height: 1.45;
+}
+
+.discover-foot {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
     display: flex;
-    flex-direction: column;
-    gap: 3px;
-    padding-bottom: 12px;
-    border-bottom: 1px solid var(--border);
-}
-
-.panel-row:last-child {
-    padding-bottom: 0;
-    border-bottom: none;
-}
-
-.panel-row-status {
-    flex-direction: row;
     align-items: center;
-    gap: 10px;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.discover-cta {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--soft);
+    transition: color 0.15s ease;
+}
+
+.discover-cta:hover {
+    color: #fff;
 }
 
 .status-dot {
@@ -357,12 +411,6 @@ h3 {
     letter-spacing: 0.1em;
     text-transform: uppercase;
     color: var(--muted);
-}
-
-.panel-value {
-    font-family: var(--font-display);
-    font-size: 0.96rem;
-    color: var(--text);
 }
 
 .section {
@@ -503,8 +551,8 @@ h3 {
 .pdu-breakdown {
     display: flex;
     flex-direction: column;
-    gap: 10px;
-    margin: 4px 0 20px;
+    gap: 9px;
+    margin: 2px 0 18px;
 }
 
 .pdu-line {
@@ -512,14 +560,14 @@ h3 {
     grid-template-columns: 88px 1fr;
     gap: 12px;
     align-items: baseline;
-    padding-bottom: 10px;
+    padding-bottom: 9px;
     border-bottom: 1px solid var(--border);
-    font-size: 0.92rem;
+    font-size: 0.91rem;
 }
 
 .pdu-line strong {
     font-family: var(--font-mono);
-    font-size: 0.72rem;
+    font-size: 0.7rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--soft);
@@ -532,23 +580,23 @@ h3 {
 
 .pdu-components-title {
     display: block;
-    margin-bottom: 10px;
+    margin-bottom: 9px;
     color: var(--text);
 }
 
 .component-list {
     list-style: none;
-    margin: 0 0 24px;
+    margin: 0 0 22px;
     padding: 0;
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 7px 16px;
+    gap: 6px 16px;
 }
 
 .component-list li {
     position: relative;
     padding-left: 14px;
-    font-size: 0.85rem;
+    font-size: 0.84rem;
     color: var(--muted);
 }
 
@@ -618,8 +666,9 @@ h3 {
 .carousel {
     display: flex;
     flex-direction: column;
-    background: #050508;
+    background: #0a0a10;
     border-right: 1px solid var(--border);
+    min-height: 0;
 }
 
 .carousel[hidden] {
@@ -633,22 +682,22 @@ h3 {
 
 .carousel-stage {
     position: relative;
-    aspect-ratio: 4 / 3;
+    flex: 1;
+    min-height: 340px;
     overflow: hidden;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: #050508;
+    background: #0a0a10;
 }
 
 .carousel-stage-wide {
+    flex: none;
+    min-height: 0;
     aspect-ratio: 16 / 10;
 }
 
 .carousel-slide {
     display: none;
-    width: 100%;
-    height: 100%;
+    position: absolute;
+    inset: 0;
     align-items: center;
     justify-content: center;
 }
@@ -657,7 +706,13 @@ h3 {
     display: flex;
 }
 
-.carousel-slide img,
+.carousel-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
 .carousel-slide video {
     width: 100%;
     height: 100%;
@@ -666,6 +721,7 @@ h3 {
 }
 
 .carousel-bar {
+    flex-shrink: 0;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -701,7 +757,7 @@ h3 {
 }
 
 .project-info {
-    padding: 36px;
+    padding: 32px 36px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -1072,6 +1128,12 @@ h3 {
         border-right: none;
         border-left: none;
         border-bottom: 1px solid var(--border);
+    }
+
+    .project-row .carousel-stage {
+        flex: none;
+        min-height: 0;
+        aspect-ratio: 4 / 3;
     }
 
     .project-row-reverse .carousel {
